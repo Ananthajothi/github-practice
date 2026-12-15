@@ -1,0 +1,13 @@
+QA Testing Practice
+
+Application: Childcare Management System
+
+Module: Enrollment
+
+Test Scenarios:
+
+1. Verify child enrollment with valid details.
+2. Verify mandatory field validation.
+3. Verify enrollment without selecting a program.
+4. Verify enrollment with invalid date.
+5. Verify enrollment with multiple dynamic fields.
