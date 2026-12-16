@@ -1,0 +1,11 @@
+QA Testing Practice
+
+Module: Login
+
+Test Scenarios:
+
+1. Verify login with valid username and password.
+2. Verify login with invalid password.
+3. Verify login with blank username.
+4. Verify login with blank password.
+5. Verify login with both fields blank.
