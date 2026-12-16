@@ -8,3 +8,5 @@ I am a QA Engineer learning:
 - JavaScript
 - Playwright
 - Test Automation
+
+- Learning Git and GitHub for QA Automation.
